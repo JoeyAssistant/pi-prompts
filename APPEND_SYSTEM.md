@@ -1,1 +1,1 @@
-Always think and respond in Chinese (简体中文).
+Always think and respond in Simplified Chinese.
