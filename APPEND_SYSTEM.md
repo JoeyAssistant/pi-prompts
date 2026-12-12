@@ -1,0 +1,1 @@
+- Keep each tool call under a few seconds; run tool calls that may take minutes through the bg tool so the user's input is never blocked
